@@ -1,0 +1,90 @@
+*{
+     font-family: 'Open sans', sans-serif;
+}
+
+h1{
+   color: #ff66b2;
+  font-family: 'Poppins', sans-serif;
+  transition: 0.3s;
+  text-align: center;
+}
+
+h1:hover{
+    color: #66ccff;
+  transform: scale(1.1);
+}
+
+table{
+    color: #ff66b2;
+    background: linear-gradient(to right, #ffb6c1, #ffd1dc);
+    padding: 20px;
+    border: 2px solid #ff66b2;
+  border-collapse: collapse; 
+}
+
+h3{
+    text-decoration: underline;
+    transition: color 0.5s;
+    color: #ff66b2;
+    background: linear-gradient(to right, #ffb6c1, #ffd1dc);
+  padding: 20px;
+  border-radius: 15px;
+  color: #ff66b2;
+  font-size: 1.2em;
+  text-align: center;
+  font-family: 'Quicksand', sans-serif;
+  width: fit-content;
+}
+
+h3:hover{
+    color: #66ccff;
+}
+
+.img-1{
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    width: 24%;
+    transition: transform 0.3s;
+    align-items: center;
+}
+
+.img-1:hover{
+    transform: scale(1.05);
+}
+
+.img-2{
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    width: 24%;
+    transition: transform 0.3s;
+    align-items: center;
+}
+
+.img-2:hover{
+    transform: scale(1.05);
+}
+
+th, td {
+      border: 1px solid black;
+      padding: 10px;
+      text-align: center;
+    }
+
+    table {
+      margin: 0 auto; 
+      border-collapse: collapse;
+      width: 60%;
+    }
+
+p{
+  text-decoration: underline;
+  padding: 20px;
+    margin: 10px auto;
+    max-width: auto;
+    background-color: #ff66b2;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(10, 1, 1, 0.1);
+    color: white;
+} 
